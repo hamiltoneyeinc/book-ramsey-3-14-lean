@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: Cite this repository and its companion preprint.
+title: "Exact Book Ramsey Numbers R(B_4, B_10) = 28 and R(B_3, B_14) = 32 via Flag Algebras, Structural Reduction, and Lean 4 Verification"
+type: software
+authors:
+  - family-names: Hamilton
+    given-names: Christopher
+license: MIT
+repository-code: "https://github.com/hamiltoneyeinc/book-ramsey-3-14-lean"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25669197"
+    description: Companion preprint
