@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Hamilton
     given-names: Christopher
+    orcid: "https://orcid.org/0009-0007-5367-8615"
 license: MIT
 repository-code: "https://github.com/hamiltoneyeinc/book-ramsey-3-14-lean"
 identifiers:

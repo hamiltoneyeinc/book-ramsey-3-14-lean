@@ -2,7 +2,7 @@
 
 The proof target states that every graph on 32 vertices contains the book `B_3`, or its complement contains the book `B_14`. The upper bound and the known 31-vertex witness give `R(B_3, B_14) = 32`.
 
-- Author: Christopher Hamilton
+- Author: Christopher Hamilton (ORCID [0009-0007-5367-8615](https://orcid.org/0009-0007-5367-8615))
 - Release tag: `v1.0.0` (pinned 40-hex commit recorded in the Leaps in Bounds certificate)
 - Archive and preprint: `10.5281/zenodo.25669197`
 - Target record: `book-ramsey-3-14`, upper bound 32, in [Leaps in Bounds](https://github.com/daniel-munro/leaps-in-bounds)
